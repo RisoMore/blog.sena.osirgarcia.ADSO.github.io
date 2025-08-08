@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blog de Inglés - Osir Morency García Pérez</title>
+  <style>
+    :root{
+      --sena-primary: #009739; /* Verde SENA */
+      --sena-secondary: #00b050;
+      --sena-dark: #004b23;
+      --max-width: 980px;
+      --radius: 12px;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{background:#f6f7f8;color:#122;line-height:1.5;margin:0;padding:24px;display:flex;justify-content:center}
+    .container{max-width:var(--max-width);width:100%}
+    header{background:linear-gradient(90deg,var(--sena-primary),var(--sena-secondary));padding:28px;border-radius:var(--radius);color:white}
+    header h1{margin:0;font-size:1.8rem}
+    header p{opacity:.95;margin-top:6px}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
+    .card{background:white;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(18,18,18,.06)}
+    iframe, embed{width:100%;border-radius:8px;border:0}
+    .meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+    .files{display:flex;flex-direction:column;gap:18px}
+    .file-embed{background:#fafafa;padding:12px;border-radius:8px;border:1px solid #eee}
+    footer{margin-top:18px;text-align:center;color:#555;font-size:.9rem}
+    @media (max-width:700px){iframe, embed{height:260px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Blog de Inglés — Osir Morency García Pérez</h1>
+      <p>Compilación de evidencias y reflexiones. Videos y documentos adjuntos.</p>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>Actividad 1</h2>
+        <iframe src="https://www.loom.com/embed/d029ec5f55a44ea7b1fa6a9fdab9ac82" allowfullscreen></iframe>
+      </section>
+
+      <section class="card">
+        <h2>Actividad 2</h2>
+        <iframe src="https://www.loom.com/embed/1ba41c2d869d4b139e80a856dd080e5f" allowfullscreen></iframe>
+      </section>
+
+      <section class="card">
+        <h2>Actividad 3</h2>
+        <iframe src="https://www.loom.com/embed/143f1f19186243dc986cf681b49d9025" allowfullscreen></iframe>
+      </section>
+
+      <section class="card">
+        <h2>Evidencias (documentos)</h2>
+        <div class="files">
+          <div class="file-embed">
+            <h3>Crónica - Osir Garcia</h3>
+            <embed src="Cronica- Osir Garcia.pdf" type="application/pdf" height="480px">
+          </div>
+          <div class="file-embed">
+            <h3>Documento - Osir Garcia</h3>
+            <embed src="Documento - Osir Garcia.pdf" type="application/pdf" height="480px">
+          </div>
+          <div class="file-embed">
+            <h3>Constructing Personal Learning Environments through ICT-Mediated Foreign Language Instruction</h3>
+            <embed src="Constructing Personal Learning Environments through ICT-Mediated Foreign Language Instruction.pdf" type="application/pdf" height="480px">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Plantilla generada para el SENA con colores institucionales. Basada en la Resolución 1825 de 2024.</p>
+    </footer>
+  </div>
+</body>
+</html>
